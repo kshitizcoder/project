@@ -1,0 +1,25 @@
+{
+  "feedback": "Feedback",
+  "screen_suffix": "Screen",
+  "White": "White",
+  "Black": "Black",
+  "Red": "Red",
+  "Green": "Green",
+  "Blue": "Blue",
+  "Yellow": "Yellow",
+  "Orange": "Orange",
+  "Pink": "Pink",
+  "Purple": "Purple",
+  "Zoom Lighting": "Zoom Lighting",
+  "fullscreen_title": "Click or Press ESC to Exit",
+  "download_panel": {
+    "title": "Screen Background",
+    "download_btn": "Download .PNG Image",
+    "custom_res": "Custom",
+    "width_placeholder": "Width px",
+    "height_placeholder": "Height px"
+  },
+  "error": {
+    "invalid_dim": "Please enter valid positive dimensions for width and height."
+  }
+}

@@ -1,0 +1,44 @@
+@import "tailwindcss";
+body {
+  font-family: "Fredoka", sans-serif;
+  background-color: #f3f4f6;
+  /* background-color: #edeef0; */
+
+  /* background-color: #e5e7eb; */
+}
+html {
+  overflow-x: hidden;
+}
+@theme {
+  /* --font-display: "Fredoka", "sans-serif"; */
+
+  --color-primary: #ff8c00;
+
+  --color-secondary: #00bfff;
+  --color-ternary: #2bee6c;
+  --color-accent: #d1d5db;
+  --color-pure: #ffffff;
+}
+/* .shadow-btn {
+  box-shadow: 0px 7px 0px -1px rgba(230, 126, 1);
+} */
+/* #d5fce2
+#e6eef5
+#e7eff6
+#e9f1f8
+#e8f0f7
+#eaf2f9
+#bcf9d3
+#ebf3fa
+#ecf4fb
+#edf5fc
+#d1d5db
+#eef6fd
+#eff7fe
+#00bfff   
+#e1e4e9
+#ff8c00  
+#2bee6c   
+#ffffff   
+#fbfdff
+#f0f8ff */

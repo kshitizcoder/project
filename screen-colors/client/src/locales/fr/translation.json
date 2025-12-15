@@ -1,0 +1,25 @@
+{
+  "feedback": "Commentaires",
+  "screen_suffix": "Écran",
+  "White": "Blanc",
+  "Black": "Noir",
+  "Red": "Rouge",
+  "Green": "Vert",
+  "Blue": "Bleu",
+  "Yellow": "Jaune",
+  "Orange": "Orange",
+  "Pink": "Rose",
+  "Purple": "Violet",
+  "Zoom Lighting": "Éclairage Zoom",
+  "fullscreen_title": "Cliquez ou appuyez sur ÉCHAP pour quitter",
+  "download_panel": {
+    "title": "Fond d'écran",
+    "download_btn": "Télécharger l'image .PNG",
+    "custom_res": "Personnalisé",
+    "width_placeholder": "Largeur px",
+    "height_placeholder": "Hauteur px"
+  },
+  "error": {
+    "invalid_dim": "Veuillez entrer des dimensions positives valides pour la largeur et la hauteur."
+  }
+}
